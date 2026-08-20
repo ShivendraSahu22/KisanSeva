@@ -14,9 +14,9 @@ import java.util.List;
 
 public class About_us extends AppCompatActivity {
 
-    private String[] names = new String[]{"Kshitij", "Abhinav", "Ishaan", "Chirag", "Pranav", "Shivam"};
+    private String[] names = new String[]{"Shivendra Sahu", "Kshitij", "Abhinav", "Ishaan", "Chirag", "Pranav", "Shivam"};
     private String[] descriptions = new String[]{"", "", "", "", "", "", ""};
-    private int[] images = new int[]{R.drawable.kshitij, R.drawable.abhinav, R.drawable.ic_ishan, R.drawable.chirag, R.drawable.pranav, R.drawable.shivam};
+    private int[] images = new int[]{R.drawable.placeholder, R.drawable.kshitij, R.drawable.abhinav, R.drawable.ic_ishan, R.drawable.chirag, R.drawable.pranav, R.drawable.shivam};
 
     private ListView listView;
 

@@ -60,8 +60,9 @@
     <string name="policy_title">सरकारी योजनाएं</string>
 
     <string name="about">अनुप्रयोग के बारे में</string>
-    <string name="about_text">This app is made for the event Hackathon conducted by Digital India and sponsered by HackerEarth.\n\nThis
-        is a open source project Source can be found at <a href="https://github.com/sukhbir-singh/AgriculturalApp">link</a></string>
+    <string name="about_text">KisanSeva is maintained by Shivendra Sahu.\n\nSource:
+        <a href="https://github.com/ShivendraSahu22/KisanSeva">https://github.com/ShivendraSahu22/KisanSeva</a>\n\nDerived from the public KisanSeva2 Smart India Hackathon project:
+        <a href="https://github.com/droidbaker/KisanSeva2">https://github.com/droidbaker/KisanSeva2</a></string>
 
     <string name="navigation_drawer_open">Open navigation drawer</string>
     <string name="navigation_drawer_close">नेविगेशन ड्रॉअर बंद करें
