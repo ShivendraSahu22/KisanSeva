@@ -1,8 +1,6 @@
 package com.uttarakhand.kisanseva2.network
 
 import android.content.Context
-import android.preference.PreferenceManager
-import android.util.Log
 import com.franmontiel.persistentcookiejar.ClearableCookieJar
 import com.franmontiel.persistentcookiejar.PersistentCookieJar
 import com.franmontiel.persistentcookiejar.cache.SetCookieCache
@@ -21,14 +19,13 @@ object RetrofitClientInstance {
 
     fun getRetrofit(context: Context?): Retrofit? {
         val logging = HttpLoggingInterceptor()
-        logging.setLevel(HttpLoggingInterceptor.Level.HEADERS)
+        logging.setLevel(HttpLoggingInterceptor.Level.BASIC)
 
         val httpClient = OkHttpClient.Builder()
         httpClient.addInterceptor(Interceptor { chain: Interceptor.Chain ->
             val original = chain.request()
             val requestBuilder = original.newBuilder()
             requestBuilder.addHeader("content-type", "application/json")
-            Log.d("SavedToken", PreferenceManager.getDefaultSharedPreferences(context).getString("token", "")!!)
             requestBuilder.addHeader("token", FirebaseAuth.getInstance().currentUser!!.uid)
 
             val request = requestBuilder.build()

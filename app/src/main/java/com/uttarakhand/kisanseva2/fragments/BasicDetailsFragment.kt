@@ -143,7 +143,6 @@ class BasicDetailsFragment : Fragment() {
                     }
 
                     override fun onResponse(call: Call<JsonObject>, response: Response<JsonObject>) {
-                        Log.d("UploadingResponse", response.body()!!.get("access_token").toString())
                         if (response.body() != null) {
                             PreferenceManager.getDefaultSharedPreferences(context).edit().putString("token", response.body()!!.get("access_token").asString).apply()
                             startActivity(Intent(context, MainActivity::class.java))
