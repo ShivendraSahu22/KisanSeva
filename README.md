@@ -142,19 +142,8 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 
 <!-- CONTACT -->
-## Contact
-Shivam Kumar - [@shivamkumard107](https://www.linkedin.com/in/shivam-kumar-a9aa96131/) - shivam.kumard107@gmail.com
 
 Complete Project Link: [https://github.com/SIH-20/NC_GEU_MK100_Codeline](https://github.com/SIH-20/NC_GEU_MK100_Codeline)
-
-
-
-<!-- ACKNOWLEDGEMENTS -->
-## Acknowledgements
-* [Smart India Hackathon](https://www.sih.gov.in/)
-* [Pranav Sharma](https://github.com/pragmatist-strategist)
-* [Mohit Ranjan](https://github.com/MohitR1999)
-* [Flaticons](https://www.flaticon.com/)
 
 
 
