@@ -12,15 +12,6 @@ Maintained by Shivendra Sahu at:
 
 https://github.com/ShivendraSahu22/KisanSeva
 
-## Upstream Attribution
-
-This repository is maintained as a derivative/fork of the public KisanSeva2 project:
-
-- https://github.com/droidbaker/KisanSeva2
-- https://github.com/SIH-20/KisanSeva-SmartIndiaHackathon
-
-Original project credits and contributor attribution are retained in `NOTICE.md` and in the app's About screen.
-
 ## Built With
 
 - Android
